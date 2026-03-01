@@ -38,7 +38,7 @@ const Navbar = () => {
       <div className="container-narrow flex items-center justify-between h-16 sm:h-20 px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-2">
           <div className="w-9 h-9 rounded-lg teal-gradient flex items-center justify-center">
-            <span className="text-accent-foreground font-bold text-lg">A</span>
+              <img className="rounded-lg" src="/logo.png" alt="Askay pvt ltd" />
           </div>
           <div className="leading-tight">
             <span className={`font-bold text-base sm:text-lg ${isScrolled ? "text-foreground" : "text-primary-foreground"}`}>

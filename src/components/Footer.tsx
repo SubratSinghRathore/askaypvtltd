@@ -10,7 +10,7 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <div className="w-9 h-9 rounded-lg teal-gradient flex items-center justify-center">
-                <span className="text-accent-foreground font-bold text-lg">A</span>
+                <img className="rounded-lg" src="/logo.png" alt="Askay pvt ltd" />
               </div>
               <div className="leading-tight">
                 <span className="font-bold text-lg">Askay Hygiene</span>
